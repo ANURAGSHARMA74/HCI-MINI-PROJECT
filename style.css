@@ -1,0 +1,306 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #050505;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ===== LIGHT MODE ===== */
+.light {
+  background: white;
+  color: black;
+}
+
+/* ===== NAVBAR ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #0a0a0a;
+}
+
+nav a, button {
+  margin: 0 10px;
+  color: cyan;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  padding: 120px;
+  font-size: 26px;
+  text-shadow: 0 0 20px cyan;
+}
+/* ===== HERO BACKGROUND ===== */
+.hero {
+  text-align: center;
+  padding: 120px;
+  color: white;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+              url("https://images.unsplash.com/photo-1542751371-adc38448a05e");
+
+  background-size: cover;
+  background-position: center;
+}
+/* ===== ABOUT SECTION ===== */
+.about {
+  text-align: center;
+  padding: 50px 80px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+section {
+  margin-bottom: 0;
+}
+/* ===== ABOUT BACKGROUND ===== */
+.about {
+  background: linear-gradient(180deg, #0a0a0a, #111);
+  text-align: center;
+  padding: 50px 80px;
+}
+.about h2 {
+  color: cyan;
+  margin-bottom: 20px;
+}
+
+/* ===== TEAM SECTION ===== */
+.team {
+  text-align: center;
+  padding: 40px;
+}
+/* ===== TEAM BACKGROUND ===== */
+.team {
+  background: #050505;
+  padding: 50px;
+  text-align: center;
+}
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* ===== PLAYER CARDS ===== */
+.player-card {
+  position: relative;
+  background: #111;
+  padding: 20px;
+  border-radius: 15px;
+  width: 200px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px cyan;
+  overflow: hidden;
+}
+
+.player-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== ACHIEVEMENTS ===== */
+.achievements {
+  text-align: center;
+  padding: 50px;
+}
+/* ===== ACHIEVEMENTS BACKGROUND ===== */
+.achievements {
+  background: linear-gradient(135deg, #0f0f0f, #1a0033);
+  padding: 50px;
+  text-align: center;
+}
+.achieve-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Achievement Cards */
+.achieve-card {
+  background: #111;
+  padding: 25px;
+  width: 220px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px purple;
+}
+
+/* Hover Effect */
+.achieve-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px purple;
+}
+
+.achieve-card h3 {
+  color: cyan;
+}
+
+/* Hover */
+.player-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px cyan;
+}
+
+.player-card:hover img {
+  filter: brightness(1.2);
+}
+section {
+  margin-bottom: 60px;
+}
+
+/* ===== ACHIEVEMENTS ===== */
+.achievements {
+  text-align: center;
+  padding: 40px;
+}
+
+.achievements ul {
+  list-style: none;
+}
+
+/* ===== MATCHES ===== */
+.matches {
+  text-align: center;
+  padding: 40px;
+}
+/* ===== MATCHES BACKGROUND ===== */
+.matches {
+  background: #0a0a0a;
+  padding: 50px;
+  text-align: center;
+}
+button {
+  padding: 10px 20px;
+  background: black;
+  border: 1px solid cyan;
+  color: cyan;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a0a0a;
+}
+/* ===== FOOTER BACKGROUND ===== */
+footer {
+  background: black;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid cyan;
+}
+/* ===== LOADER ===== */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .achieve-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* ===== SOCIAL ICONS ===== */
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 24px;
+  color: cyan;
+  transition: 0.3s;
+}
+
+/* Hover Effects */
+.social-icons a:hover {
+  color: white;
+  transform: scale(1.3);
+}
+
+/* Instagram Color */
+.social-icons a:hover .fa-instagram {
+  color: #e1306c;
+}
+
+/* YouTube Color */
+.social-icons a:hover .fa-youtube {
+  color: red;
+}
+
+/* Twitter Color */
+.social-icons a:hover .fa-twitter {
+  color: #1da1f2;
+}
+/* ===== MATCH SECTION ===== */
+.matches {
+  background: #0a0a0a;
+  text-align: center;
+  padding: 60px;
+}
+
+.match-box {
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  width: 350px;
+  margin: auto;
+  box-shadow: 0 0 20px cyan;
+  transition: 0.3s;
+}
+
+.match-box:hover {
+  box-shadow: 0 0 40px cyan;
+}
+
+/* Teams */
+.teams {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.vs {
+  margin: 0 10px;
+  color: purple;
+}
+
+/* Score */
+.score {
+  font-size: 30px;
+  margin: 15px 0;
+  color: cyan;
+}
+
+/* Winner */
+#winner {
+  margin: 10px 0;
+  font-size: 18px;
+  color: lime;
+}
+
+/* Button */
+.match-box button {
+  padding: 10px 20px;
+  border: none;
+  background: black;
+  color: cyan;
+  border: 1px solid cyan;
+  cursor: pointer;
+}
+}

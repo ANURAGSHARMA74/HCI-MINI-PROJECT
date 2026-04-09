@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Revenant XSpark</title>
+
+<!-- 🔤 Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- ⭐ Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔄 ===== LOADING SCREEN ===== -->
+<div id="loader">
+  <h1>Loading XSpark...</h1>
+</div>
+
+<!-- 🔝 ===== NAVBAR ===== -->
+<header>
+  <h1>⚡ XSpark</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#team">Team</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#matches">Matches</a>
+    <button id="toggleMode">🌙</button>
+  </nav>
+</header>
+
+<!-- 🎮 ===== HERO SECTION ===== -->
+<section class="hero">
+  <h2>India’s Esports Powerhouse</h2>
+  <p>
+    Revenant XSpark is one of India’s most dominant BGMI teams, known for
+    aggressive gameplay, clutch moments, and championship victories.
+  </p>
+</section>
+
+<!-- 📖 ===== ABOUT SECTION ===== -->
+<section class="about">
+  <h2>About XSpark</h2>
+  <p>
+    Revenant XSpark is a leading esports organization in India, founded by ScoutOP.
+    The team has consistently performed at the highest level in BGMI tournaments,
+    securing multiple titles and building a massive fanbase.
+  </p>
+
+  <p>
+    Known for their fearless strategies and coordinated gameplay, XSpark continues
+    to dominate the competitive scene and inspire upcoming gamers.
+  </p>
+</section>
+
+<!-- 👥 ===== TEAM SECTION ===== -->
+<section id="team" class="team">
+  <h2>Our Players</h2>
+
+  <div class="team-container">
+
+    <!-- Player 1 -->
+    <div class="player-card">
+      <img src="images/scoutop.jpg">
+      <h3>ScoutOP</h3>
+      <p>Leader</p>
+      <i class="fa-solid fa-crown"></i>
+    </div>
+
+    <!-- Player 2 -->
+    <div class="player-card">
+      <img src="images/jokerr.jpg">
+      <h3>Jokerr</h3>
+      <p>Assaulter</p>
+      <i class="fa-solid fa-gun"></i>
+    </div>
+
+    <!-- Player 3 -->
+    <div class="player-card">
+      <img src="images/sarang.jpg">
+      <h3>Sarang</h3>
+      <p>Support</p>
+      <i class="fa-solid fa-shield"></i>
+    </div>
+
+    <!-- Player 4 -->
+    <div class="player-card">
+      <img src="images/spraygod.jpg">
+      <h3>Spraygod</h3>
+      <p>Fragger</p>
+      <i class="fa-solid fa-fire"></i>
+    </div>
+
+  </div>
+</section>
+
+<!-- 🏆 ===== ACHIEVEMENTS SECTION ===== -->
+<!-- 🏆 ===== ACHIEVEMENTS SECTION ===== -->
+<section id="achievements" class="achievements">
+  <h2>Achievements</h2>
+
+  <div class="achieve-container">
+
+    <div class="achieve-card">
+      <h3>🏆 BGIS 2024</h3>
+      <p>Champions of India’s biggest BGMI tournament.</p>
+    </div>
+
+    <div class="achieve-card">
+      <h3>🥇 Tournament Wins</h3>
+      <p>Multiple victories across national-level competitions.</p>
+    </div>
+
+    <div class="achieve-card">
+      <h3>🔥 Top Ranking</h3>
+      <p>Consistently ranked among India’s top esports teams.</p>
+    </div>
+
+  </div>
+</section>
+<!-- 🎯 ===== MATCHES SECTION ===== -->
+<!-- 🎯 ===== MATCHES SECTION ===== -->
+<section id="matches" class="matches">
+  <h2>Match Arena</h2>
+
+  <div class="match-box">
+
+    <div class="teams">
+      <span id="team1">XSpark</span>
+      <span class="vs">VS</span>
+      <span id="team2">Soul</span>
+    </div>
+
+    <div class="score">
+      <span id="score1">0</span> - <span id="score2">0</span>
+    </div>
+
+    <p id="winner"></p>
+
+    <button onclick="generateMatch()">Start Match</button>
+
+  </div>
+</section>
+
+<!-- 📞 ===== FOOTER ===== -->
+<!-- 📞 ===== FOOTER ===== -->
+<footer>
+  <p>Follow XSpark</p>
+
+  <div class="social-icons">
+    <a href="https://www.instagram.com/teamx_spark/" target="_blank">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://www.youtube.com/@officialscoutop" target="_blank">
+      <i class="fa-brands fa-youtube"></i>
+    </a>
+
+    <a href="https://twitter.com/" target="_blank">
+      <i class="fa-brands fa-twitter"></i>
+    </a>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
